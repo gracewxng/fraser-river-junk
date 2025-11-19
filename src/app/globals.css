@@ -1,26 +1,60 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --brand-navy: #0c2845;
+  --brand-sky: #4aa5d4;
+  --brand-seafoam: #7ed0ff;
+  --brand-forest: #3d6a3b;
+  --brand-sand: #f4f4f2;
+  --neutral-ink: #1f2b37;
+  --neutral-body: #475467;
+  --neutral-border: #d7dde5;
+  --surface: #ffffff;
+  --surface-muted: #f7fafc;
+  --font-display: var(--font-poppins);
+  --font-body: var(--font-karla);
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-brand-navy: var(--brand-navy);
+  --color-brand-sky: var(--brand-sky);
+  --color-brand-seafoam: var(--brand-seafoam);
+  --color-brand-forest: var(--brand-forest);
+  --color-surface: var(--surface);
+  --color-surface-muted: var(--surface-muted);
+  --color-ink: var(--neutral-ink);
+  --color-body: var(--neutral-body);
+  --color-border: var(--neutral-border);
+  --font-display: var(--font-display);
+  --font-body: var(--font-body);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+* {
+  box-sizing: border-box;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-body), system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  color: var(--neutral-body);
+  background: var(--surface-muted);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-display), system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  color: var(--neutral-ink);
+}
+
+p {
+  line-height: 1.7;
+}
+
+section {
+  padding-block: clamp(3rem, 6vw, 5rem);
 }
