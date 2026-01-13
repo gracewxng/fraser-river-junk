@@ -46,8 +46,9 @@ const testimonials = [
 export default function Home() {
   return (
     <div className="space-y-16">
-      <section className="relative left-1/2 right-1/2 w-screen -translate-x-1/2 overflow-hidden bg-gradient-to-br from-brand-navy via-brand-sky to-brand-forest py-16 text-white shadow-xl sm:py-20">
-        <div className="mx-auto grid max-w-6xl gap-10 px-6 sm:px-10 lg:grid-cols-[1.2fr_0.8fr] lg:items-center">
+      <section className="relative left-1/2 right-1/2 w-screen -translate-x-1/2 overflow-hidden py-16 text-white shadow-xl sm:py-20" style={{ backgroundImage: "url('/northshore.jpg')", backgroundSize: "cover", backgroundPosition: "center" }}>
+        <div className="absolute inset-0 bg-gradient-to-br from-brand-navy/70 via-brand-sky/60 to-brand-forest/70"></div>
+        <div className="relative mx-auto grid max-w-6xl gap-10 px-6 sm:px-10 lg:grid-cols-[1.2fr_0.8fr] lg:items-center z-10">
           <div>
             <p className="text-xs font-semibold uppercase tracking-[0.4em] text-brand-seafoam">
               Student-owned since 2020
@@ -57,7 +58,7 @@ export default function Home() {
               across Metro Vancouver.
             </h1>
             <p className="mt-6 max-w-2xl text-base text-white/85 sm:text-lg">
-              Every crew member is a local student from BCIT, SFU, or Langara.
+              Every crew member is a local secondary and post secondary student.
               We show up with insured labour, transparent pricing, and a
               recycling-first mindset.
             </p>
@@ -83,7 +84,7 @@ export default function Home() {
           </div>
           <div className="relative rounded-3xl bg-white/10 p-6 backdrop-blur">
             <Image
-              src="/logo.jpg"
+              src="/logo.webp"
               alt="Fraser River Junk Removal logo"
               width={160}
               height={160}
@@ -104,7 +105,7 @@ export default function Home() {
             </div>
           </div>
         </div>
-        <div className="pointer-events-none absolute inset-0">
+        <div className="pointer-events-none absolute inset-0 z-0">
           <div className="absolute -right-24 -top-24 h-72 w-72 rounded-full bg-white/10 blur-3xl" />
           <div className="absolute bottom-0 left-10 h-32 w-32 rounded-full bg-brand-seafoam/40 blur-3xl" />
         </div>
@@ -156,7 +157,7 @@ export default function Home() {
               Student crews
             </p>
             <h2 className="mt-3 text-3xl font-semibold text-color-ink">
-              BCIT, SFU, and Langara students with professional training
+              Secondary and post secondary students with professional training
             </h2>
             <p className="mt-4 text-base text-color-body">
               We wanted a job that keeps couches out of alleys and tuition paid

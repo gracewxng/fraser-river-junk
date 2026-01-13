@@ -15,7 +15,7 @@ export default function Header() {
         <div className="flex items-center gap-3">
           <Link href="/" className="flex items-center gap-3">
             <Image
-              src="/logo.jpg"
+              src="/logo.webp"
               alt="Fraser River Junk Removal"
               width={64}
               height={64}

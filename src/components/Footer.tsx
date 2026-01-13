@@ -24,7 +24,7 @@ export default function Footer() {
           </p>
         </div>
         <div>
-          <h3 className="text-sm font-semibold uppercase tracking-wide">
+          <h3 className="text-sm font-semibold uppercase tracking-wide !text-sky-300">
             Service Area
           </h3>
           <ul className="mt-3 space-y-1 text-sm text-white/80">
@@ -34,7 +34,7 @@ export default function Footer() {
           </ul>
         </div>
         <div>
-          <h3 className="text-sm font-semibold uppercase tracking-wide">
+          <h3 className="text-sm font-semibold uppercase tracking-wide !text-sky-300">
             Contact
           </h3>
           <p className="mt-3 text-sm text-white/80">

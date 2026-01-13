@@ -33,6 +33,18 @@ const services = [
     ],
   },
   {
+    title: "Moving Services with Box Truck",
+    description:
+      "Full-service moving with a box truck and two trained movers. Perfect for residential moves, office relocations, or large furniture deliveries.",
+    starting: "$120 / hr",
+    includes: [
+      "Two-hour minimum",
+      "Two professional movers included",
+      "Box truck with loading equipment",
+      "Full-service packing assistance available",
+    ],
+  },
+  {
     title: "Donation & Recycling Runs",
     description:
       "Perfect for estates, offices, or film sets with items still in great shape. We coordinate with local charities.",
@@ -75,8 +87,8 @@ export default function ServicesPage() {
         </h1>
         <p className="mt-4 text-base text-color-body">
           Inspired by the clarity you see on larger operators, we streamlined
-          our menu to four core services. Pick the style that fits your project,
-          and we’ll customize from there.
+          our menu to five core services. Pick the style that fits your project,
+          and we'll customize from there.
         </p>
       </section>
 

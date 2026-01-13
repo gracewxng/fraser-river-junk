@@ -18,8 +18,7 @@ export default function AboutPage() {
         <p className="mt-4 text-base text-color-body">
           We launched Fraser River Junk Removal during finals week when we
           realized classmates needed flexible, well-paying work that also
-          cleaned up the city we love. Today, we coordinate crews from BCIT,
-          SFU, Langara, VCC, and CapU to serve homeowners, renters, property
+          cleaned up the city we love. Today, we coordinate secondary and post secondary student crews to serve homeowners, renters, property
           managers, and contractors across Metro Vancouver.
         </p>
       </section>
@@ -37,7 +36,7 @@ export default function AboutPage() {
             </li>
             <li>
               <span className="font-semibold text-brand-navy">Community-rooted:</span>{" "}
-              We sponsor shoreline cleanups, alley revitalizations, and campus
+              We sponsor local secondary organizations, alley revitalizations, and campus
               move-out donation drives.
             </li>
             <li>
